@@ -1,0 +1,7 @@
+{
+  "name": "FerroFind Pro",
+  "description": "High-performance magnetometer-based metal detector with AI signal analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
